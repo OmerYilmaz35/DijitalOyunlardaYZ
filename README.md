@@ -1,4 +1,4 @@
-﻿# Dijital Oyunlarda Yapay Zekâ — Haftalık Çalışmalar (Hafta 1–1)
+﻿# Dijital Oyunlarda Yapay Zekâ — Haftalık Çalışmalar (Hafta 1–2)
 
 Bu depo, **Dijital Oyunlarda Yapay Zekâ** dersinin haftalık uygulamalarını, bonus görevlerini, Unity 6 (`6000.2.12f1`) sahnelerini, deney ölçümlerini ve ekran görüntülerini içerir.
 
@@ -7,8 +7,9 @@ Bu depo, **Dijital Oyunlarda Yapay Zekâ** dersinin haftalık uygulamalarını, 
 | Hafta | Konu / Ödev | Tür | Rapor / Doküman | Öne Çıkanlar & Bonuslar |
 |---|---|---|---|---|
 | **Hafta 1** | [Görüş ve Yön Fonksiyonları](Hafta1-GorusVeYon/) | C# Konsol | [README](Hafta1-GorusVeYon/README.md) | `Vector2D`, kareköksüz/acos'suz `IsInFov`, `SideOf`, 10/10 test |
-
+| **Hafta 2** | [Akıllı Kule (Kestirim & Balistik)](Hafta2-AkilliKule/) | C# Konsol | [README](Hafta2-AkilliKule/README.md) | Kesin/yaklaşık kestirim, 2B balistik, 6 senaryo + **3B `Vector3D` ek görevi** |
 ---
 
 ## Çalıştırma
 - **Hafta 1–2:** İlgili klasörde `dotnet run` çalıştırın.
+
