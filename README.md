@@ -1,4 +1,4 @@
-﻿# Dijital Oyunlarda Yapay Zekâ — Haftalık Çalışmalar (Hafta 1–4)
+﻿# Dijital Oyunlarda Yapay Zekâ — Haftalık Çalışmalar (Hafta 1–5)
 
 Bu depo, **Dijital Oyunlarda Yapay Zekâ** dersinin haftalık uygulamalarını, bonus görevlerini, Unity 6 (`6000.2.12f1`) sahnelerini, deney ölçümlerini ve ekran görüntülerini içerir.
 
@@ -10,6 +10,7 @@ Bu depo, **Dijital Oyunlarda Yapay Zekâ** dersinin haftalık uygulamalarını, 
 | **Hafta 2** | [Akıllı Kule (Kestirim & Balistik)](Hafta2-AkilliKule/) | C# Konsol | [README](Hafta2-AkilliKule/README.md) | Kesin/yaklaşık kestirim, 2B balistik, 6 senaryo + **3B `Vector3D` ek görevi** |
 | **Hafta 3** | [Gözcü](Hafta3-Gozcu/) | Unity 6 (URP) | [README](Hafta3-Gozcu/README.md) | Arazi, `CharacterController`, New Input System, `Gozcu.cs` + **Tarama, Yükseklik Tuzağı, Takip (+10)** |
 | **Hafta 4** | [Dağ Yolu A*](Hafta4-DagYolu/) | Unity 6 (URP) | [RAPOR](Hafta4-DagYolu/RAPOR.md) | Eğim maliyeti, 8 komşuluk, köşe kesmeme, Oktil vs Manhattan + **MinHeap, Yokuş Yukarı, Yol Düzeltme** |
+| **Hafta 5** | [Köşe Noktaları](Hafta5-KoseNoktalari/) | Unity 6 (URP) | [RAPOR](Hafta5-KoseNoktalari/RAPOR.md) | `W0–W8` + `K1–K4` (13 düğüm, 18,5 m), Ping-Pong devriye + **Yol Yumuşatma (+10)** |
 
 ---
 
@@ -18,6 +19,8 @@ Bu depo, **Dijital Oyunlarda Yapay Zekâ** dersinin haftalık uygulamalarını, 
 ![Hafta 3 Gözcü](Hafta3-Gozcu/Screenshots/Hafta3_Sahne.png)
 
 ![Hafta 4 Dağ Yolu](Hafta4-DagYolu/Screenshots/Hafta4_DagYolu.png)
+
+![Hafta 5 Köşe Noktaları](Hafta5-KoseNoktalari/Screenshots/Hafta5_Sahne.png)
 
 ---
 
