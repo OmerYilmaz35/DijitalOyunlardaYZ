@@ -1,0 +1,3 @@
+Ayar1_LinkAcik_Camur1|Status=PathComplete|Route=C (Orta - Atlama Bağlantısı)|Corners=4|Len=12,52|Cost=12,52
+Ayar2_LinkKapali_Camur2|Status=PathComplete|Route=A (Üst - Çamur)|Corners=6|Len=16,11|Cost=22,11
+Ayar3_LinkKapali_Camur5|Status=PathComplete|Route=B (Alt - Sığ Su & Kapı)|Corners=5|Len=22,15|Cost=26,24
