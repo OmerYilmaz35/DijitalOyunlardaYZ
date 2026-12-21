@@ -1,4 +1,4 @@
-﻿# Dijital Oyunlarda Yapay Zekâ — Haftalık Çalışmalar (Hafta 1–6)
+﻿# Dijital Oyunlarda Yapay Zekâ — Haftalık Çalışmalar (Hafta 1–7)
 
 Bu depo, **Dijital Oyunlarda Yapay Zekâ** dersinin haftalık uygulamalarını, bonus görevlerini, Unity 6 (`6000.2.12f1`) sahnelerini, deney ölçümlerini ve ekran görüntülerini içerir.
 
@@ -12,6 +12,7 @@ Bu depo, **Dijital Oyunlarda Yapay Zekâ** dersinin haftalık uygulamalarını, 
 | **Hafta 4** | [Dağ Yolu A*](Hafta4-DagYolu/) | Unity 6 (URP) | [RAPOR](Hafta4-DagYolu/RAPOR.md) | Eğim maliyeti, 8 komşuluk, köşe kesmeme, Oktil vs Manhattan + **MinHeap, Yokuş Yukarı, Yol Düzeltme** |
 | **Hafta 5** | [Köşe Noktaları](Hafta5-KoseNoktalari/) | Unity 6 (URP) | [RAPOR](Hafta5-KoseNoktalari/RAPOR.md) | `W0–W8` + `K1–K4` (13 düğüm, 18,5 m), Ping-Pong devriye + **Yol Yumuşatma (+10)** |
 | **Hafta 6** | [Kestirme mi, Güvenli Yol mu?](Hafta6-KestirmeMiGuvenliYolMu/) | Unity 6 (AI Nav 2.0) | [RAPOR](Hafta6-KestirmeMiGuvenliYolMu/RAPOR.md) | `Camur` & `SigSu`, `NavMeshLink`, `SlidingDoor` (Carve), 3 ayar + **Çamurda Yavaşlama (+10)** |
+| **Hafta 7** | [Sesi Duyan Bekçi (FSM)](Hafta7-SesiDuyanBekci/) | Unity 6 (AI Nav 2.0) | [RAPOR](Hafta7-SesiDuyanBekci/RAPOR.md) | 5 durumlu State deseni (`Araştır` dahil), New Input System `MakeNoise (N)`, diyagram & geçiş tablosu |
 
 ---
 
@@ -28,6 +29,12 @@ Bu depo, **Dijital Oyunlarda Yapay Zekâ** dersinin haftalık uygulamalarını, 
 ![Hafta 6 Ayar 2](Hafta6-KestirmeMiGuvenliYolMu/Screenshots/Ayar2_LinkKapali_Camur2.png)
 
 ![Hafta 6 Ayar 3](Hafta6-KestirmeMiGuvenliYolMu/Screenshots/Ayar3_LinkKapali_Camur5.png)
+
+![Hafta 7 Devriye](Hafta7-SesiDuyanBekci/Screenshots/Hafta7_1_Devriye.png)
+
+![Hafta 7 Araştır](Hafta7-SesiDuyanBekci/Screenshots/Hafta7_2_Arastir.png)
+
+![Hafta 7 Kovala](Hafta7-SesiDuyanBekci/Screenshots/Hafta7_3_Kovala.png)
 
 ---
 
