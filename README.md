@@ -1,4 +1,4 @@
-﻿# Dijital Oyunlarda Yapay Zekâ — Haftalık Çalışmalar (Hafta 1–7)
+﻿# Dijital Oyunlarda Yapay Zekâ — Haftalık Çalışmalar (Hafta 1–8)
 
 Bu depo, **Dijital Oyunlarda Yapay Zekâ** dersinin haftalık uygulamalarını, bonus görevlerini, Unity 6 (`6000.2.12f1`) sahnelerini, deney ölçümlerini ve ekran görüntülerini içerir.
 
@@ -13,6 +13,7 @@ Bu depo, **Dijital Oyunlarda Yapay Zekâ** dersinin haftalık uygulamalarını, 
 | **Hafta 5** | [Köşe Noktaları](Hafta5-KoseNoktalari/) | Unity 6 (URP) | [RAPOR](Hafta5-KoseNoktalari/RAPOR.md) | `W0–W8` + `K1–K4` (13 düğüm, 18,5 m), Ping-Pong devriye + **Yol Yumuşatma (+10)** |
 | **Hafta 6** | [Kestirme mi, Güvenli Yol mu?](Hafta6-KestirmeMiGuvenliYolMu/) | Unity 6 (AI Nav 2.0) | [RAPOR](Hafta6-KestirmeMiGuvenliYolMu/RAPOR.md) | `Camur` & `SigSu`, `NavMeshLink`, `SlidingDoor` (Carve), 3 ayar + **Çamurda Yavaşlama (+10)** |
 | **Hafta 7** | [Sesi Duyan Bekçi (FSM)](Hafta7-SesiDuyanBekci/) | Unity 6 (AI Nav 2.0) | [RAPOR](Hafta7-SesiDuyanBekci/RAPOR.md) | 5 durumlu State deseni (`Araştır` dahil), New Input System `MakeNoise (N)`, diyagram & geçiş tablosu |
+| **Hafta 9** | [Davranış Ağaçları & Steering](Hafta9-DavranisAgaclariVeSteering/) | Unity 6 (Behavior) | [RAPOR](Hafta9-DavranisAgaclariVeSteering/RAPOR.md) | `Vehicle`, `SteeringBehaviors` (Seek/Flee/Arrive/Pursuit/Evade/Wander), `GuardSenses` + 6 Behavior Graph düğümü |
 
 ---
 
@@ -40,5 +41,5 @@ Bu depo, **Dijital Oyunlarda Yapay Zekâ** dersinin haftalık uygulamalarını, 
 
 ## Çalıştırma
 - **Hafta 1–2:** İlgili klasörde `dotnet run` çalıştırın.
-- **Hafta 3–7:** İlgili hafta klasörünü doğrudan **Unity Hub (Unity 6 / 6000.2.12f1)** ile açıp `Assets/Scenes/` içindeki hazır sahneyi açarak `Play`'e basın.
+- **Hafta 3–12:** İlgili hafta klasörünü **Unity Hub (Unity 6 / 6000.2.12f1)** ile açıp `Assets/Scripts/` veya `Assets/Scenes/` içeriğini çalıştırabilirsiniz.
 
