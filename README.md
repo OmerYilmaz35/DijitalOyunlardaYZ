@@ -1,4 +1,4 @@
-﻿# Dijital Oyunlarda Yapay Zekâ — Haftalık Çalışmalar (Hafta 1–8)
+﻿# Dijital Oyunlarda Yapay Zekâ — Haftalık Çalışmalar (Hafta 1–9)
 
 Bu depo, **Dijital Oyunlarda Yapay Zekâ** dersinin haftalık uygulamalarını, bonus görevlerini, Unity 6 (`6000.2.12f1`) sahnelerini, deney ölçümlerini ve ekran görüntülerini içerir.
 
@@ -14,6 +14,7 @@ Bu depo, **Dijital Oyunlarda Yapay Zekâ** dersinin haftalık uygulamalarını, 
 | **Hafta 6** | [Kestirme mi, Güvenli Yol mu?](Hafta6-KestirmeMiGuvenliYolMu/) | Unity 6 (AI Nav 2.0) | [RAPOR](Hafta6-KestirmeMiGuvenliYolMu/RAPOR.md) | `Camur` & `SigSu`, `NavMeshLink`, `SlidingDoor` (Carve), 3 ayar + **Çamurda Yavaşlama (+10)** |
 | **Hafta 7** | [Sesi Duyan Bekçi (FSM)](Hafta7-SesiDuyanBekci/) | Unity 6 (AI Nav 2.0) | [RAPOR](Hafta7-SesiDuyanBekci/RAPOR.md) | 5 durumlu State deseni (`Araştır` dahil), New Input System `MakeNoise (N)`, diyagram & geçiş tablosu |
 | **Hafta 9** | [Davranış Ağaçları & Steering](Hafta9-DavranisAgaclariVeSteering/) | Unity 6 (Behavior) | [RAPOR](Hafta9-DavranisAgaclariVeSteering/RAPOR.md) | `Vehicle`, `SteeringBehaviors` (Seek/Flee/Arrive/Pursuit/Evade/Wander), `GuardSenses` + 6 Behavior Graph düğümü |
+| **Hafta 10** | [Uygulama Haftası: Üs](Hafta10-UygulamaUs/) | Unity 6 (Behavior) | [RAPOR](Hafta10-UygulamaUs/RAPOR.md) | `PatrolRoute`, `Vision`, `GuardFSM`, `Runaway`, `GameLoop` + 5 Behavior Graph düğümü & FSM karşılaştırması |
 
 ---
 
